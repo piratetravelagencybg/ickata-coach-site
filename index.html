@@ -1,0 +1,885 @@
+﻿<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="ICKATA COACH - персонален фитнес коуч с индивидуални тренировки, хранителни режими и онлайн коучинг."
+  />
+  <title>ICKATA COACH | Трансформирай тялото си</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand">
+        <img src="%D0%BB%D0%BE%D0%B3%D0%BE.jpg" alt="ICKATA COACH" class="brand-logo" />
+        <span class="brand-text">ICKATA <span>COACH</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Отвори меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#services" class="nav-link">Услуги</a>
+        <a href="#about" class="nav-link">За мен</a>
+        <a href="#transformations" class="nav-link">Резултати</a>
+        <a href="#faq" class="nav-link">Въпроси</a>
+        <a href="#contact" class="btn btn-primary nav-cta">Запиши се</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-noise"></div>
+      <div class="hero-lines"></div>
+      <div class="container hero-container">
+        <div class="hero-layout" data-aos="fade-up">
+          <div class="hero-copy">
+            <div class="hero-chip">
+              <span class="eyebrow-dot"></span>
+              Персонален фитнес коучинг
+            </div>
+            <span class="hero-kicker">ICKATA Coach</span>
+            <h1 class="hero-title">Силен старт. Ясен план. Постоянна подкрепа.</h1>
+            <p class="hero-description">
+              Премиум коучинг за отслабване, покачване на мускулна маса и цялостна физическа трансформация.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary btn-hero-main">
+                Започни
+                <i class="fas fa-chevron-right"></i>
+              </a>
+              <a href="#contact" class="btn btn-outline btn-hero-secondary">Резервирай</a>
+            </div>
+          </div>
+
+          <div class="hero-figure">
+            <div class="hero-figure-glow"></div>
+            <img src="ickata%20ai%202.png" alt="ICKATA AI Hero" class="hero-image" />
+          </div>
+        </div>
+
+        <div class="hero-benefits">
+          <div class="hero-benefit">
+            <i class="fas fa-dumbbell"></i>
+            <span>Персонален подход</span>
+          </div>
+          <div class="hero-benefit">
+            <i class="fas fa-circle-check"></i>
+            <span>Онлайн и офлайн коучинг</span>
+          </div>
+          <div class="hero-benefit">
+            <i class="fas fa-circle-check"></i>
+            <span>Режим за резултати</span>
+          </div>
+        </div>
+
+        <div class="hero-slider-dots" aria-hidden="true">
+          <span></span>
+          <span class="active"></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <a href="#services" class="scroll-indicator">
+          <span>Разгледай</span>
+          <i class="fas fa-chevron-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <section class="section results-quiz" id="results-quiz">
+      <div class="container">
+        <div class="quiz-shell" data-aos="fade-up">
+          <div class="quiz-overview">
+            <div class="quiz-copy">
+              <span class="section-tag">ICKATA анализ</span>
+              <h2>Колко бързо ще постигнеш резултат с <span class="quiz-brand-line"><span class="quiz-brand-accent">ICKATA</span><span class="quiz-brand-punctuation">?</span></span></h2>
+              <p>
+                Персонализиран кратък анализ според твоята цел, текуща форма, навици и ангажираност.
+                Попълва се бързо, изглежда като premium app onboarding и ти дава реалистична ориентировъчна посока.
+              </p>
+            </div>
+
+            <div class="quiz-badges" aria-hidden="true">
+              <div class="quiz-badge-card">
+                <i class="fas fa-bolt"></i>
+                <span>Бърз анализ</span>
+              </div>
+              <div class="quiz-badge-card">
+                <i class="fas fa-chart-line"></i>
+                <span>Реалистични срокове</span>
+              </div>
+              <div class="quiz-badge-card">
+                <i class="fas fa-dumbbell"></i>
+                <span>Препоръка от ICKATA</span>
+              </div>
+            </div>
+
+            <div class="quiz-overview-actions">
+              <button type="button" class="btn btn-primary btn-glow quiz-open-btn" id="openQuizBtn">
+                Отвори въпросника
+                <i class="fas fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="quiz-modal" id="quizModal" aria-hidden="true">
+            <div class="quiz-modal-backdrop" data-quiz-close="true"></div>
+            <div class="quiz-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="quizModalTitle">
+              <div class="quiz-modal-topbar">
+                <div class="quiz-modal-brand">
+                  <img src="%D0%BB%D0%BE%D0%B3%D0%BE.jpg" alt="ICKATA COACH" class="quiz-modal-brand-logo" />
+                  <span class="quiz-modal-brand-text">ICKATA <span>COACH</span></span>
+                </div>
+                <button type="button" class="quiz-modal-close" id="closeQuizBtn" aria-label="Затвори въпросника">
+                  <i class="fas fa-xmark"></i>
+                </button>
+              </div>
+
+              <div class="quiz-modal-body">
+                <div class="quiz-modal-intro">
+                  <h3 id="quizModalTitle">Колко бързо ще постигнеш резултат с <span class="quiz-brand-line"><span class="quiz-brand-accent">ICKATA</span><span class="quiz-brand-punctuation">?</span></span></h3>
+                  <p>Попълни стъпките и виж реалистичен ориентир за твоята трансформация.</p>
+                </div>
+
+          <div class="quiz-app" id="ickataQuiz" data-step="0">
+            <div class="quiz-progress-card">
+              <div class="quiz-progress-top">
+                <span class="quiz-progress-label">Стъпка <strong id="quizCurrentStep">1</strong> / <strong id="quizTotalSteps">8</strong></span>
+                <span class="quiz-progress-percent" id="quizProgressPercent">12%</span>
+              </div>
+              <div class="quiz-progress-bar">
+                <span id="quizProgressFill"></span>
+              </div>
+            </div>
+
+            <div class="quiz-stage">
+              <article class="quiz-step is-active" data-step="0" data-question="goal">
+                <div class="quiz-step-head">
+                  <span class="quiz-step-kicker">Стъпка 1</span>
+                  <h3>Каква е твоята цел?</h3>
+                  <p>Избери фокуса, към който искаш да насочим анализа.</p>
+                </div>
+                <div class="quiz-options-grid quiz-options-grid-goal">
+                  <button type="button" class="quiz-option-card" data-field="goal" data-value="loss">
+                    <span class="quiz-option-icon"><i class="fas fa-fire"></i></span>
+                    <strong>Отслабване</strong>
+                    <small>Редукция на мазнини и по-лека визия</small>
+                  </button>
+                  <button type="button" class="quiz-option-card" data-field="goal" data-value="muscle">
+                    <span class="quiz-option-icon"><i class="fas fa-dumbbell"></i></span>
+                    <strong>Качване на мускулна маса</strong>
+                    <small>По-плътна и силна физика</small>
+                  </button>
+                  <button type="button" class="quiz-option-card" data-field="goal" data-value="cut">
+                    <span class="quiz-option-icon"><i class="fas fa-gem"></i></span>
+                    <strong>Изчистване / релеф</strong>
+                    <small>По-остра форма и дефиниция</small>
+                  </button>
+                  <button type="button" class="quiz-option-card" data-field="goal" data-value="tone">
+                    <span class="quiz-option-icon"><i class="fas fa-heart-pulse"></i></span>
+                    <strong>По-добра форма и тонус</strong>
+                    <small>Стегнато тяло и повече енергия</small>
+                  </button>
+                </div>
+              </article>
+
+              <article class="quiz-step" data-step="1" data-question="gender">
+                <div class="quiz-step-head">
+                  <span class="quiz-step-kicker">Стъпка 2</span>
+                  <h3>Какъв е твоят пол?</h3>
+                  <p>Използва се само за по-точен ориентировъчен анализ.</p>
+                </div>
+                <div class="quiz-options-grid quiz-options-grid-two">
+                  <button type="button" class="quiz-option-card quiz-option-card-inline" data-field="gender" data-value="male">
+                    <span class="quiz-option-icon"><i class="fas fa-mars"></i></span>
+                    <strong>Мъж</strong>
+                  </button>
+                  <button type="button" class="quiz-option-card quiz-option-card-inline" data-field="gender" data-value="female">
+                    <span class="quiz-option-icon"><i class="fas fa-venus"></i></span>
+                    <strong>Жена</strong>
+                  </button>
+                </div>
+              </article>
+
+              <article class="quiz-step" data-step="2" data-question="age">
+                <div class="quiz-step-head">
+                  <span class="quiz-step-kicker">Стъпка 3</span>
+                  <h3>На колко години си?</h3>
+                  <p>Плъзни селектора до твоята възраст.</p>
+                </div>
+                <div class="quiz-slider-card">
+                  <div class="quiz-slider-display">
+                    <span>Възраст</span>
+                    <strong><span id="ageValue">28</span> г.</strong>
+                  </div>
+                  <input class="quiz-range" type="range" id="ageRange" min="16" max="60" value="28" step="1" data-field="age" />
+                  <div class="quiz-slider-scale">
+                    <span>16</span>
+                    <span>60</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="quiz-step" data-step="3" data-question="height">
+                <div class="quiz-step-head">
+                  <span class="quiz-step-kicker">Стъпка 4</span>
+                  <h3>Какъв е твоят ръст?</h3>
+                  <p>Това помага да изчислим ориентировъчната ти изходна точка.</p>
+                </div>
+                <div class="quiz-slider-card">
+                  <div class="quiz-slider-display">
+                    <span>Ръст</span>
+                    <strong><span id="heightValue">178</span> см</strong>
+                  </div>
+                  <input class="quiz-range" type="range" id="heightRange" min="145" max="210" value="178" step="1" data-field="height" />
+                  <div class="quiz-slider-scale">
+                    <span>145 см</span>
+                    <span>210 см</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="quiz-step" data-step="4" data-question="weight">
+                <div class="quiz-step-head">
+                  <span class="quiz-step-kicker">Стъпка 5</span>
+                  <h3>Какво е текущото ти тегло?</h3>
+                  <p>Смарт fitness scale стил, за да направим анализа по-реалистичен.</p>
+                </div>
+                <div class="quiz-slider-card quiz-slider-card-scale">
+                  <div class="quiz-scale-topline">
+                    <span>Текущо тегло</span>
+                    <strong><span id="weightValue">82</span> кг</strong>
+                  </div>
+                  <div class="quiz-scale-shell">
+                    <div class="quiz-scale-glow"></div>
+                    <input class="quiz-range quiz-range-weight" type="range" id="weightRange" min="40" max="180" value="82" step="1" data-field="weight" />
+                    <div class="quiz-scale-markers" aria-hidden="true">
+                      <span>40</span>
+                      <span>70</span>
+                      <span>100</span>
+                      <span>140</span>
+                      <span>180</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="quiz-step" data-step="5" data-question="activity">
+                <div class="quiz-step-head">
+                  <span class="quiz-step-kicker">Стъпка 6</span>
+                  <h3>Колко често тренираш в момента?</h3>
+                  <p>Избери най-близкия до реалността вариант.</p>
+                </div>
+                <div class="quiz-options-grid">
+                  <button type="button" class="quiz-option-card" data-field="activity" data-value="none">
+                    <strong>Не тренирам</strong>
+                    <small>Старт от нулата</small>
+                  </button>
+                  <button type="button" class="quiz-option-card" data-field="activity" data-value="low">
+                    <strong>1–2 пъти седмично</strong>
+                    <small>Непостоянен ритъм</small>
+                  </button>
+                  <button type="button" class="quiz-option-card" data-field="activity" data-value="mid">
+                    <strong>3–4 пъти седмично</strong>
+                    <small>Добра база</small>
+                  </button>
+                  <button type="button" class="quiz-option-card" data-field="activity" data-value="high">
+                    <strong>5+ пъти седмично</strong>
+                    <small>Силен навик</small>
+                  </button>
+                </div>
+              </article>
+
+              <article class="quiz-step" data-step="6" data-question="nutrition">
+                <div class="quiz-step-head">
+                  <span class="quiz-step-kicker">Стъпка 7</span>
+                  <h3>Как се храниш в момента?</h3>
+                  <p>Храненето е един от най-силните фактори за скоростта на прогреса.</p>
+                </div>
+                <div class="quiz-options-grid quiz-options-grid-three">
+                  <button type="button" class="quiz-option-card" data-field="nutrition" data-value="poor">
+                    <strong>Лошо</strong>
+                    <small>Без структура и контрол</small>
+                  </button>
+                  <button type="button" class="quiz-option-card" data-field="nutrition" data-value="average">
+                    <strong>Средно</strong>
+                    <small>Има добри дни, но не е подредено</small>
+                  </button>
+                  <button type="button" class="quiz-option-card" data-field="nutrition" data-value="good">
+                    <strong>Добре</strong>
+                    <small>Имам сравнително добър режим</small>
+                  </button>
+                </div>
+              </article>
+
+              <article class="quiz-step" data-step="7" data-question="commitment">
+                <div class="quiz-step-head">
+                  <span class="quiz-step-kicker">Стъпка 8</span>
+                  <h3>Колко си готов да се ангажираш?</h3>
+                  <p>Тук идва разликата между временен ентусиазъм и реална трансформация.</p>
+                </div>
+                <div class="quiz-options-grid quiz-options-grid-three">
+                  <button type="button" class="quiz-option-card quiz-option-card-commitment" data-field="commitment" data-value="low">
+                    <strong>Малко</strong>
+                    <small>Искам лек старт</small>
+                  </button>
+                  <button type="button" class="quiz-option-card quiz-option-card-commitment" data-field="commitment" data-value="medium">
+                    <strong>Средно</strong>
+                    <small>Готов съм за стабилен ритъм</small>
+                  </button>
+                  <button type="button" class="quiz-option-card quiz-option-card-commitment" data-field="commitment" data-value="high">
+                    <strong>Много</strong>
+                    <small>Искам сериозна промяна</small>
+                  </button>
+                </div>
+              </article>
+
+              <article class="quiz-step quiz-step-loading" data-step="8">
+                <div class="quiz-loading-card">
+                  <div class="quiz-loading-rings" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+                  <h3>Анализираме твоите данни...</h3>
+                  <p>Сверяваме целта, навиците и текущата ти форма, за да покажем реалистичен ориентир.</p>
+                </div>
+              </article>
+
+              <article class="quiz-step quiz-step-result" data-step="9">
+                <div class="quiz-result-layout">
+                  <div class="quiz-result-card">
+                    <span class="quiz-result-kicker">Твоят анализ</span>
+                    <h3>Според въведените от теб данни</h3>
+                    <p class="quiz-result-summary" id="quizSummary"></p>
+
+                    <div class="quiz-result-timelines">
+                      <div class="quiz-result-metric">
+                        <span>Ориентировъчен първи видим резултат</span>
+                        <strong id="quizVisibleResult"></strong>
+                      </div>
+                      <div class="quiz-result-metric">
+                        <span>Ориентировъчен сериозен резултат</span>
+                        <strong id="quizMajorResult"></strong>
+                      </div>
+                    </div>
+
+                    <div class="quiz-result-highlight">
+                      <span>С ICKATA можеш да стигнеш до резултат по-бързо</span>
+                      <p id="quizHighlight"></p>
+                    </div>
+
+                    <div class="quiz-result-service">
+                      <span>Препоръчан формат</span>
+                      <strong id="quizService"></strong>
+                    </div>
+
+                    <div class="quiz-result-cta">
+                      <h4>Готов ли си да започнеш своята трансформация?</h4>
+                      <div class="quiz-result-actions">
+                        <a href="tel:+359XXXXXXXXX" class="btn btn-primary btn-glow">Звънни ми</a>
+                        <a href="https://facebook.com/ickata.coach" target="_blank" rel="noopener" class="btn btn-outline">Пиши ми във Facebook</a>
+                        <a href="https://instagram.com/ickata_coach" target="_blank" rel="noopener" class="btn btn-outline">Пиши ми в Instagram</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="quiz-lead-card">
+                    <div class="quiz-lead-head">
+                      <span class="quiz-lead-kicker">Получи анализа</span>
+                      <h4>Изпрати ми анализа</h4>
+                      <p>Остави контакт и използвай анализа като старт за следващата стъпка с ICKATA.</p>
+                    </div>
+                    <form class="quiz-lead-form" id="quizLeadForm" novalidate>
+                      <label>
+                        Име
+                        <input type="text" name="lead-name" id="quizLeadName" placeholder="Твоето име" required />
+                      </label>
+                      <label>
+                        Телефон
+                        <input type="tel" name="lead-phone" id="quizLeadPhone" placeholder="+359 888 000 000" required />
+                      </label>
+                      <label>
+                        WhatsApp (optional)
+                        <input type="text" name="lead-whatsapp" id="quizLeadWhatsapp" placeholder="+359 888 000 000" />
+                      </label>
+                      <button type="submit" class="btn btn-primary btn-glow btn-full">Изпрати ми анализа</button>
+                      <div class="form-success quiz-form-success" id="quizLeadSuccess">Анализът е готов. ICKATA ще се свърже с теб възможно най-скоро.</div>
+                    </form>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="quiz-nav">
+              <button type="button" class="btn btn-ghost quiz-nav-btn" id="quizBackBtn">
+                <i class="fas fa-arrow-left"></i>
+                Назад
+              </button>
+              <button type="button" class="btn btn-primary btn-glow quiz-nav-btn" id="quizNextBtn">
+                Напред
+                <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Моите услуги</span>
+          <h2>Избери най-доброто за твоята цел</h2>
+          <p>Всяка услуга е създадена така, че да ти даде ясна структура, постоянен контрол и реален прогрес.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-aos="fade-up">
+            <div class="service-icon"><i class="fas fa-dumbbell"></i></div>
+            <h3>Персонални тренировки</h3>
+            <p>Лични тренировки с фокус върху техника, прогресия и изграждане на силна физика.</p>
+            <a href="#contact" class="service-link">Искам старт <i class="fas fa-arrow-right"></i></a>
+          </article>
+
+          <article class="service-card" data-aos="fade-up" data-delay="100">
+            <div class="service-icon"><i class="fas fa-apple-whole"></i></div>
+            <h3>Хранителни режими</h3>
+            <p>Индивидуален хранителен план, съобразен с целта, ежедневието и предпочитанията ти.</p>
+            <a href="#contact" class="service-link">Искам режим <i class="fas fa-arrow-right"></i></a>
+          </article>
+
+          <article class="service-card" data-aos="fade-up" data-delay="200">
+            <div class="service-icon"><i class="fas fa-mobile-screen-button"></i></div>
+            <h3>Онлайн коучинг</h3>
+            <p>Постоянна връзка, проверки, корекции и насоки, където и да се намираш.</p>
+            <a href="#contact" class="service-link">Искам онлайн коучинг <i class="fas fa-arrow-right"></i></a>
+          </article>
+
+          <article class="service-card" data-aos="fade-up" data-delay="300">
+            <div class="service-icon"><i class="fas fa-clipboard-list"></i></div>
+            <h3>Тренировъчни програми</h3>
+            <p>Подредена система за тренировки във фитнес, у дома или в комбиниран вариант.</p>
+            <a href="#contact" class="service-link">Искам програма <i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-media" data-aos="fade-right">
+          <img src="ickata beach.jpeg" alt="ICKATA на плажа" class="about-image zoomable-image" />
+<div class="about-mini-gallery">
+            <img src="viber_%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2026-04-15_15-00-38-510.jpg" alt="ICKATA с клиент" class="about-mini-image zoomable-image" />
+            <img src="viber_%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2026-04-15_15-01-20-031.jpg" alt="Спортен успех" class="about-mini-image zoomable-image" />
+          </div>
+        </div>
+
+        <div class="about-content" data-aos="fade-left">
+          <span class="section-tag">За треньора</span>
+          <h2>Работя с хора, които искат повече от временна мотивация.</h2>
+          <p>
+            При мен няма случайни тренировки и общи съвети. Всеки клиент получава личен план, ясна структура
+            и постоянна обратна връзка, за да има реално развитие.
+          </p>
+          <p>
+            Фокусът е върху дисциплина, правилен подход и устойчиви резултати — независимо дали целта е
+            отслабване, покачване на мускулна маса или цялостна промяна във формата.
+          </p>
+
+          <div class="about-points">
+            <div><i class="fas fa-check-circle"></i> Индивидуален подход към всеки клиент</div>
+            <div><i class="fas fa-check-circle"></i> Ясна структура и следене на прогреса</div>
+            <div><i class="fas fa-check-circle"></i> Онлайн и присъствена работа</div>
+            <div><i class="fas fa-check-circle"></i> Реални резултати без излишно усложняване</div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary btn-glow">Работи с мен</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Защо ICKATA</span>
+          <h2>Разликата е в системата, не само в мотивацията</h2>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card" data-aos="fade-up">
+            <i class="fas fa-user-check"></i>
+            <h3>Личен подход</h3>
+            <p>Планът се прави спрямо твоето тяло, навици, време и конкретна цел.</p>
+          </article>
+          <article class="why-card" data-aos="fade-up" data-delay="100">
+            <i class="fas fa-layer-group"></i>
+            <h3>Реална структура</h3>
+            <p>Тренировки, хранене и контрол са подредени в работеща система.</p>
+          </article>
+          <article class="why-card" data-aos="fade-up" data-delay="200">
+            <i class="fas fa-comments"></i>
+            <h3>Постоянна подкрепа</h3>
+            <p>Не оставаш сам между две тренировки или две проверки.</p>
+          </article>
+          <article class="why-card" data-aos="fade-up" data-delay="300">
+            <i class="fas fa-sliders"></i>
+            <h3>Персонални корекции</h3>
+            <p>Планът се адаптира според прогреса, а не остава статичен.</p>
+          </article>
+          <article class="why-card" data-aos="fade-up" data-delay="400">
+            <i class="fas fa-globe"></i>
+            <h3>Онлайн и офлайн</h3>
+            <p>Можем да работим заедно в залата или дистанционно.</p>
+          </article>
+          <article class="why-card" data-aos="fade-up" data-delay="500">
+            <i class="fas fa-trophy"></i>
+            <h3>Фокус върху резултат</h3>
+            <p>Целта не е просто да започнеш, а да стигнеш до реалната промяна.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section transformations" id="transformations">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Резултати</span>
+          <h2>Истински моменти от пътя към по-добрата форма</h2>
+          <p>Секцията е подготвена и за бъдещ before/after slider, но вече показва реална среда и реални хора.</p>
+        </div>
+
+        <div class="transformations-grid">
+          <article class="transformation-card transformation-photo-card" data-aos="fade-up">
+            <img src="viber_%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2026-04-15_15-00-38-510.jpg" alt="ICKATA и клиент" class="transformation-photo zoomable-image" />
+            <div class="tf-meta">
+              <strong>Работа с клиенти</strong>
+              <span>Присъствени тренировки</span>
+              <b>Форма, дисциплина и постоянство</b>
+            </div>
+          </article>
+
+          <article class="transformation-card transformation-photo-card" data-aos="fade-up" data-delay="100">
+            <img src="viber_%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2026-04-15_15-01-20-031.jpg" alt="Спортен успех" class="transformation-photo zoomable-image" />
+            <div class="tf-meta">
+              <strong>Спортен дух</strong>
+              <span>Състезателна подготовка</span>
+              <b>Характер, контрол и победа</b>
+            </div>
+          </article>
+
+          <article class="transformation-card" data-aos="fade-up" data-delay="200">
+            <div class="tf-visual">
+              <div class="tf-side">Преди</div>
+              <div class="tf-divider"><i class="fas fa-arrow-right"></i></div>
+              <div class="tf-side active">След</div>
+            </div>
+            <div class="tf-meta">
+              <strong>Клиент 03</strong>
+              <span>24 седмици</span>
+              <b>Подготвено за реална трансформация</b>
+            </div>
+          </article>
+        </div>
+
+        <div id="beforeAfterSlider" class="future-hook">Бъдеща интеграция: before/after slider</div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Отзиви</span>
+          <h2>Какво казват клиентите</h2>
+        </div>
+
+        <div class="testimonials-shell">
+          <div class="testimonials-track" id="testimonialsTrack">
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Работата с ICKATA ми даде дисциплина и видими резултати още в първите седмици."</p>
+              <div class="testimonial-author">
+                <strong>Мартин</strong>
+                <span>Минус 12 кг за 3 месеца</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Най-силното е, че всичко е подредено и съобразено с ежедневието ми, а не копирано отнякъде."</p>
+              <div class="testimonial-author">
+                <strong>Стефан</strong>
+                <span>Онлайн коучинг</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Не получих просто програма, а постоянна подкрепа, контрол и ясна посока."</p>
+              <div class="testimonial-author">
+                <strong>Димитър</strong>
+                <span>Премиум план</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Онлайн работата върви отлично. Има обратна връзка, корекции и усещане, че някой наистина следи прогреса."</p>
+              <div class="testimonial-author">
+                <strong>Алекс</strong>
+                <span>Покачване на маса</span>
+              </div>
+            </article>
+          </div>
+          <div class="slider-dots" id="testimonialsDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="how">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">&#1050;&#1072;&#1082; &#1088;&#1072;&#1073;&#1086;&#1090;&#1080;</span>
+          <h2>&#1063;&#1077;&#1090;&#1080;&#1088;&#1080; &#1103;&#1089;&#1085;&#1080; &#1089;&#1090;&#1098;&#1087;&#1082;&#1080; &#1076;&#1086; &#1087;&#1088;&#1086;&#1084;&#1103;&#1085;&#1072;&#1090;&#1072;</h2>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card" data-aos="fade-up">
+            <span class="process-number">01</span>
+            <div class="process-top">
+              <span class="process-icon"><i class="fas fa-phone-volume"></i></span>
+              <span class="process-kicker">&#1057;&#1090;&#1098;&#1087;&#1082;&#1072; 01</span>
+            </div>
+            <h3>&#1050;&#1086;&#1085;&#1090;&#1072;&#1082;&#1090;</h3>
+            <p>&#1055;&#1080;&#1096;&#1077;&#1096; &#1084;&#1080;, &#1079;&#1074;&#1098;&#1085;&#1080;&#1096; &#1080;&#1083;&#1080; &#1087;&#1086;&#1087;&#1098;&#1083;&#1074;&#1072;&#1096; &#1092;&#1086;&#1088;&#1084;&#1072;&#1090;&#1072;.</p>
+          </article>
+          <article class="process-card" data-aos="fade-up" data-delay="100">
+            <span class="process-number">02</span>
+            <div class="process-top">
+              <span class="process-icon"><i class="fas fa-chart-line"></i></span>
+              <span class="process-kicker">&#1057;&#1090;&#1098;&#1087;&#1082;&#1072; 02</span>
+            </div>
+            <h3>&#1040;&#1085;&#1072;&#1083;&#1080;&#1079;</h3>
+            <p>&#1054;&#1073;&#1089;&#1098;&#1078;&#1076;&#1072;&#1084;&#1077; &#1090;&#1077;&#1082;&#1091;&#1097;&#1086;&#1090;&#1086; &#1089;&#1098;&#1089;&#1090;&#1086;&#1103;&#1085;&#1080;&#1077;, &#1085;&#1072;&#1074;&#1080;&#1094;&#1080;&#1090;&#1077; &#1080; &#1082;&#1086;&#1085;&#1082;&#1088;&#1077;&#1090;&#1085;&#1072;&#1090;&#1072; &#1094;&#1077;&#1083;.</p>
+          </article>
+          <article class="process-card" data-aos="fade-up" data-delay="200">
+            <span class="process-number">03</span>
+            <div class="process-top">
+              <span class="process-icon"><i class="fas fa-clipboard-list"></i></span>
+              <span class="process-kicker">&#1057;&#1090;&#1098;&#1087;&#1082;&#1072; 03</span>
+            </div>
+            <h3>&#1055;&#1077;&#1088;&#1089;&#1086;&#1085;&#1072;&#1083;&#1077;&#1085; &#1087;&#1083;&#1072;&#1085;</h3>
+            <p>&#1055;&#1086;&#1083;&#1091;&#1095;&#1072;&#1074;&#1072;&#1096; &#1080;&#1085;&#1076;&#1080;&#1074;&#1080;&#1076;&#1091;&#1072;&#1083;&#1085;&#1072; &#1089;&#1090;&#1088;&#1072;&#1090;&#1077;&#1075;&#1080;&#1103; &#1079;&#1072; &#1090;&#1088;&#1077;&#1085;&#1080;&#1088;&#1086;&#1074;&#1082;&#1080; &#1080; &#1093;&#1088;&#1072;&#1085;&#1077;&#1085;&#1077;.</p>
+          </article>
+          <article class="process-card" data-aos="fade-up" data-delay="300">
+            <span class="process-number">04</span>
+            <div class="process-top">
+              <span class="process-icon"><i class="fas fa-bolt"></i></span>
+              <span class="process-kicker">&#1057;&#1090;&#1098;&#1087;&#1082;&#1072; 04</span>
+            </div>
+            <h3>&#1057;&#1090;&#1072;&#1088;&#1090; &#1085;&#1072; &#1090;&#1088;&#1072;&#1085;&#1089;&#1092;&#1086;&#1088;&#1084;&#1072;&#1094;&#1080;&#1103;&#1090;&#1072;</h3>
+            <p>&#1047;&#1072;&#1087;&#1086;&#1095;&#1074;&#1072;&#1084;&#1077; &#1088;&#1072;&#1073;&#1086;&#1090;&#1072; &#1089; &#1082;&#1086;&#1085;&#1090;&#1088;&#1086;&#1083;, &#1072;&#1076;&#1072;&#1087;&#1090;&#1072;&#1094;&#1080;&#1080; &#1080; &#1087;&#1086;&#1089;&#1090;&#1086;&#1103;&#1085;&#1077;&#1085; &#1087;&#1088;&#1086;&#1075;&#1088;&#1077;&#1089;.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Често задавани въпроси</span>
+          <h2>Всичко важно преди да започнем</h2>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Работиш ли онлайн?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Да. Онлайн коучингът включва план, проверки, обратна връзка и постоянен контакт.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Колко бързо ще видя резултат?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Първите промени обикновено се усещат още в първите седмици, а видимите резултати идват с постоянство.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Правиш ли персонални режими?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Да. Режимите се правят според твоята цел, храните, ежедневието и възможностите ти.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Подходящо ли е и за начинаещи?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Да. Начинаещите често прогресират най-добре, когато стартират с правилна система още от самото начало.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta" id="final-cta">
+      <div class="container final-cta-box" data-aos="fade-up">
+        <span class="section-tag">Готов ли си?</span>
+        <h2>Мечтаната ти форма не идва от чакане.<br />Идва от действие.</h2>
+        <p>Изпрати съобщение още днес и нека изградим план, който работи за теб.</p>
+        <div class="hero-actions final-cta-actions">
+          <a href="#contact" class="btn btn-primary btn-glow">Започни трансформация</a>
+          <a href="tel:+359XXXXXXXXX" class="btn btn-secondary">Обади се сега</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Контакт</span>
+          <h2>Направи първата крачка</h2>
+          <p>Попълни формата и ще получиш обратна връзка възможно най-бързо.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-panel" data-aos="fade-right">
+            <form class="contact-form" id="contactForm" novalidate>
+              <label>
+                Име
+                <input type="text" id="name" name="name" placeholder="Твоето име" required />
+              </label>
+              <label>
+                Телефон
+                <input type="tel" id="phone" name="phone" placeholder="+359 888 000 000" required />
+              </label>
+              <label>
+                Съобщение
+                <textarea id="message" name="message" rows="5" placeholder="Опиши целта си..." required></textarea>
+              </label>
+              <button type="submit" class="btn btn-primary btn-glow btn-full">
+                <i class="fas fa-paper-plane"></i>
+                Изпрати запитване
+              </button>
+              <div class="form-success" id="formSuccess">Съобщението е изпратено успешно.</div>
+            </form>
+          </div>
+
+          <div class="contact-side" data-aos="fade-left">
+            <div class="contact-links">
+              <a href="https://wa.me/359XXXXXXXXX?text=Zdravei%2C%20interesuvam%20se%20ot%20coaching" target="_blank" rel="noopener" class="contact-link whatsapp">
+                <i class="fab fa-whatsapp"></i>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <span>Пиши ми директно</span>
+                </div>
+              </a>
+              <a href="tel:+359XXXXXXXXX" class="contact-link phone">
+                <i class="fas fa-phone"></i>
+                <div>
+                  <strong>Телефон</strong>
+                  <span>+359 XXX XXX XXX</span>
+                </div>
+              </a>
+              <a href="https://instagram.com/ickata_coach" target="_blank" rel="noopener" class="contact-link instagram">
+                <i class="fab fa-instagram"></i>
+                <div>
+                  <strong>Instagram</strong>
+                  <span>@ickata_coach</span>
+                </div>
+              </a>
+            </div>
+
+            <div class="contact-photo-card contact-photo-grid">
+              <img src="viber_%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2026-04-15_15-01-00-411.jpg" alt="Тренировка с ICKATA" class="contact-photo zoomable-image" />
+              <img src="viber_%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2026-04-15_15-00-38-510.jpg" alt="Клиентски резултати" class="contact-photo contact-photo-small zoomable-image" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="%D0%BB%D0%BE%D0%B3%D0%BE.jpg" alt="ICKATA COACH" class="footer-logo" />
+        <p class="footer-text">Премиум фитнес коучинг с реална структура, личен подход и фокус върху резултата.</p>
+      </div>
+      <div>
+        <h3>Навигация</h3>
+        <a href="#services">Услуги</a>
+        <a href="#about">За мен</a>
+        <a href="#contact">Контакт</a>
+      </div>
+      <div>
+        <h3>Социални мрежи</h3>
+        <a href="https://instagram.com/ickata_coach" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/359XXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="tel:+359XXXXXXXXX">Телефон</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 ICKATA COACH. Всички права запазени.</p>
+      <p>Подготвено за бъдещи модули: quiz, calculator, slider, AI chatbot.</p>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" id="mobileStickyBar">
+    <a href="tel:+359XXXXXXXXX">
+      <i class="fas fa-phone"></i>
+      <span>Обади се</span>
+    </a>
+    <a href="https://wa.me/359XXXXXXXXX?text=Zdravei%2C%20interesuvam%20se%20ot%20coaching" target="_blank" rel="noopener">
+      <i class="fab fa-whatsapp"></i>
+      <span>WhatsApp</span>
+    </a>
+    <a href="#contact">
+      <i class="fas fa-calendar-check"></i>
+      <span>Запиши се</span>
+    </a>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Затвори">
+      <i class="fas fa-xmark"></i>
+    </button>
+    <img src="" alt="" class="lightbox-image" id="lightboxImage" />
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
